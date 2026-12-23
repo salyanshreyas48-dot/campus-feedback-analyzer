@@ -1,0 +1,9 @@
+venv/
+.venv/
+node_modules/
+dist/
+__pycache__/
+*.db
+.env
+.DS_Store
+feedback_backup.csv
